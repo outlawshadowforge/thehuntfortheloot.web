@@ -1,0 +1,50 @@
+
+
+        .box {
+            max-width: 800px;
+            margin: auto;
+            border: 1px solid #00ff88;
+            padding: 25px;
+        }
+
+        img {
+            margin-top: 25px;
+            max-width: 500px;
+            width: 100%;
+            border: 1px solid #00ff88;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>Archive Node 002</h1>
+
+    <h2>Outlaw Shadowforge</h2>
+
+    <p>"Welcome, stranger."</p>
+
+    <p>
+        "I see that you have stumbled upon a little secret I have hidden."
+    </p>
+
+    <p>
+        "Therefore, I have a small riddle for you:"
+    </p>
+
+    <p>
+        <b>
+        The more you take from me,
+        the larger I become.
+        What am I?
+        </b>
+    </p>
+
+    <img src="images/mystery.jpg" alt="Mysterious Image">
+
+</div>
+
+</body>
+</html>
